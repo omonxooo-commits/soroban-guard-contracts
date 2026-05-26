@@ -80,6 +80,7 @@ members = [
     "vulnerable/mixed_collateral_decimals",
     "vulnerable/signed_unsigned_wrap",
     "vulnerable/abs_min_overflow",
+    "vulnerable/future_oracle_timestamp",
 ]
 
 [workspace.dependencies]
